@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="1">
+  <iq:application id="49fb0a3a-7c7e-47c2-9f6a-8a1b3a0f5a65"
+                  type="watchface"
+                  name="Tac165"
+                  launcherIcon="@Drawables.LauncherIcon"
+                  minSdkVersion="3.2.0"
+                  version="1.0.0">
+    <iq:products>
+      <iq:product id="fr165"/>
+    </iq:products>
+    <iq:permissions>
+      <iq:uses-permission id="ACCESS_ACTIVITY"/>
+      <iq:uses-permission id="ACCESS_HEARTRATE"/>
+    </iq:permissions>
+    <iq:languages>
+      <iq:language>en</iq:language>
+    </iq:languages>
+    <iq:barrels/>
+  </iq:application>
+</iq:manifest>

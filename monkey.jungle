@@ -1,0 +1,11 @@
+# SDK/Build
+app.name = Tac165
+app.uuid = 49fb0a3a-7c7e-47c2-9f6a-8a1b3a0f5a65
+app.version = 1.0.0
+app.type = watchface
+
+# Target your Forerunner 165 (AMOLED)
+project.targets = fr165
+
+# Min SDK version
+minSdkVersion = 3.2.0

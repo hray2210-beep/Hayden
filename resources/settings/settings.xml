@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings>
+  <setting id="accentColor" type="list" default="od_green" label="Accent Color">
+    <option label="OD Green" value="od_green"/>
+    <option label="Rescue Orange" value="rescue_orange"/>
+    <option label="Station Red" value="station_red"/>
+    <option label="Coyote Brown" value="coyote"/>
+    <option label="Stealth Gray" value="stealth"/>
+  </setting>
+  <setting id="showLabels" type="boolean" default="true" label="Show Small Labels"/>
+</settings>
